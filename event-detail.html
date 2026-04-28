@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Evently</title>
+    <link rel="stylesheet" href="eventdetail.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-logo">
+        <img src="images/eventlyLogo.svg" alt="logo" />
+      </div>
+
+      <div class="nav-search">
+        <input
+          type="text"
+          placeholder="Search for Events"
+          class="search-input"
+          id="searchInput"
+        />
+      </div>
+
+      <div class="nav-links">
+        <a href="events.html" class="nav-link">Book Ticket</a>
+        <a href="createevent.html" class="nav-link">Create Event</a>
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="signup.html" class="nav-btn">Sign in</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu"></button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="events.html" class="mobile-link">Book Ticket</a>
+      <a href="#" class="mobile-link">Create Event</a>
+      <a href="login.html" class="mobile-link">Login</a>
+      <a href="signup.html" class="mobile-link highlight">Sign in</a>
+    </div>
+
+    <!-- HERO BANNER -->
+    <section class="event-hero">
+      <img
+        src="https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?w=1200&q=80"
+        alt="AP Dhillon Concert"
+        class="hero-img"
+      />
+      <div class="hero-overlay"></div>
+      <div class="hero-text">
+        <h1 class="title">AP dhillion</h1>
+        <p class="hero-desc">
+          Indian singer, songwriter, and music producer known for blending
+          Punjabi and contemporary hip-hop sounds.
+        </p>
+      </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main class="detail-page">
+      <!-- FILTER ROW -->
+      <div class="filter-row">
+        <h2 class="filter-heading">All days and times</h2>
+        <button class="location-drop" id="locationDrop">
+          <span id="locationLabel">London, England, UK</span>
+        </button>
+      </div>
+
+      <hr class="section-divider" />
+
+      <!-- EVENT LISTING CARDS -->
+      <div class="event-list" id="eventList">
+        <!-- Cards injected by JS -->
+      </div>
+    </main>
+
+    <!-- LOCATION DROPDOWN -->
+    <div class="dropdown-menu" id="dropdownMenu">
+      <ul class="dropdown-list">
+        <li data-location="London, England, UK">London, England, UK</li>
+        <li data-location="Manchester, England, UK">Manchester, England, UK</li>
+        <li data-location="Birmingham, England, UK">Birmingham, England, UK</li>
+        <li data-location="New York, USA">New York, USA</li>
+        <li data-location="Toronto, Canada">Toronto, Canada</li>
+      </ul>
+    </div>
+
+    <script src="eventDetail.js"></script>
+  </body>
+</html>

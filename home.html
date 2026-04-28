@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Evently</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-logo">
+        <img src="images/eventlyLogo.svg" alt="logo" />
+      </div>
+
+      <div class="nav-search">
+        <input
+          type="text"
+          placeholder="Search for Events"
+          class="search-input"
+          id="searchInput"
+        />
+      </div>
+
+      <div class="nav-links">
+        <a href="events.html" class="nav-link">Book Ticket</a>
+        <a href="createevent.html" class="nav-link">Create Event</a>
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="signup.html" class="nav-btn">Sign in</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu"></button>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="booking.html" class="mobile-link">Book Ticket</a>
+      <a href="createevent.html" class="mobile-link">Create Event</a>
+      <a href="login.html" class="mobile-link">Login</a>
+      <a href="signup.html" class="mobile-link highlight">Sign in</a>
+    </div>
+
+    <main class="hero">
+      <div class="hero-bg-blob blob-1"></div>
+      <div class="hero-bg-blob blob-2"></div>
+      <div class="hero-bg-blob blob-3"></div>
+
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="line line-1">The Shows You <em>Love.</em></span>
+          <span class="line line-2">Only a <em>Click Away.</em></span>
+        </h1>
+        <p class="hero-sub">
+          Grab your tickets for latest movies,<br />
+          hottest concerts, and must-see live events<br />
+          before they're gone.
+        </p>
+        <div class="hero-cta">
+          <a href="events.html" class="btn-primary">Explore Events</a>
+          <a href="booking.html" class="btn-ghost">Book a Ticket</a>
+        </div>
+      </div>
+
+      <div class="features-strip">
+        <div class="feature-item">
+          <span>Book Anytime</span>
+        </div>
+        <div class="feature-divider"></div>
+        <div class="feature-item">
+          <span>Refundable Tickets</span>
+        </div>
+        <div class="feature-divider"></div>
+        <div class="feature-item">
+          <span>Smart Deals</span>
+        </div>
+      </div>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>

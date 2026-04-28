@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Event</title>
+    <link rel="stylesheet" href="createevent.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-logo">
+        <img src="images/eventlyLogo.svg" alt="logo" />
+      </div>
+
+      <div class="nav-search">
+        <input
+          type="text"
+          placeholder="Search for Events"
+          class="search-input"
+          id="searchInput"
+        />
+      </div>
+
+      <div class="nav-links">
+        <a href="events.html" class="nav-link">Book Ticket</a>
+        <a href="createevent.html" class="nav-link">Create Event</a>
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="signup.html" class="nav-btn">Sign in</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu"></button>
+    </nav>
+
+    <div class="navbar-placeholder"></div>
+
+    <div class="container">
+      <h1>Create Event</h1>
+
+      <form id="eventForm">
+        <div class="form-group">
+          <label>Event Title</label>
+          <input type="text" id="title" required />
+        </div>
+
+        <div class="form-group">
+          <label>Category</label>
+          <select id="category">
+            <option>Pop</option>
+            <option>Classical</option>
+            <option>Opera</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Date</label>
+          <input type="date" id="date" required />
+        </div>
+
+        <div class="form-group">
+          <label>Location</label>
+          <input type="text" id="location" required />
+        </div>
+
+        <div class="form-group">
+          <label>Price (£)</label>
+          <input type="number" id="price" required />
+        </div>
+
+        <div class="form-group">
+          <label>Upload Image</label>
+          <input type="file" id="image" />
+        </div>
+
+        <button type="submit" class="btn">Create Event</button>
+      </form>
+
+      <!-- Preview Card -->
+      <div class="preview">
+        <h2>Preview</h2>
+        <div class="card" id="previewCard">
+          <img id="previewImg" src="#" alt="#" />
+          <div class="card-body">
+            <span class="badge" id="previewCategory">POP</span>
+            <h3 id="previewTitle">Event Name</h3>
+            <p id="previewDate">Date</p>
+            <p id="previewLocation">Location</p>
+            <p class="price" id="previewPrice">£0</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="createevent.js"></script>
+  </body>
+</html>

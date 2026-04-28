@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Evently – Book Seats</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="booking.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-logo">
+        <img src="images/eventlyLogo.svg" alt="logo" />
+      </div>
+
+      <div class="nav-search">
+        <input
+          type="text"
+          placeholder="Search for Events"
+          class="search-input"
+          id="searchInput"
+        />
+      </div>
+
+      <div class="nav-links">
+        <a href="events.html" class="nav-link">Book Ticket</a>
+        <a href="createevent.html" class="nav-link">Create Event</a>
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="signup.html" class="nav-btn">Sign in</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu"></button>
+    </nav>
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="events.html" class="mobile-link">Book Ticket</a>
+      <a href="#" class="mobile-link">Create Event</a>
+      <a href="login.html" class="mobile-link">Login</a>
+      <a href="signup.html" class="mobile-link highlight">Sign in</a>
+    </div>
+
+    <!-- PAGE -->
+    <main class="booking-page">
+      <!-- EVENT INFO -->
+      <section class="event-info" id="eventInfo">
+        <h1 class="event-venue">
+          Royal Albert Hall – Concert Hall, London, England, UK
+        </h1>
+        <div class="event-meta-row">
+          <span class="event-meta-item">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <rect
+                x="1"
+                y="2"
+                width="12"
+                height="11"
+                rx="1.5"
+                stroke="#B3B3C6"
+                stroke-width="1.3"
+              />
+              <path
+                d="M4.5 1v2.5M9.5 1v2.5M1 5.5h12"
+                stroke="#B3B3C6"
+                stroke-width="1.3"
+                stroke-linecap="round"
+              />
+            </svg>
+            Mar 06 – 2025
+          </span>
+          <span class="event-meta-item">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <circle
+                cx="7"
+                cy="7"
+                r="5.5"
+                stroke="#B3B3C6"
+                stroke-width="1.3"
+              />
+              <path
+                d="M7 4v3.5L9.5 9"
+                stroke="#B3B3C6"
+                stroke-width="1.3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            20:00 Pm
+          </span>
+        </div>
+        <p class="booked-hint">
+          <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
+            <circle
+              cx="6.5"
+              cy="6.5"
+              r="5.5"
+              stroke="#E53E3E"
+              stroke-width="1.2"
+            />
+            <path
+              d="M6.5 4v3.5"
+              stroke="#E53E3E"
+              stroke-width="1.3"
+              stroke-linecap="round"
+            />
+            <circle cx="6.5" cy="9.5" r="0.6" fill="#E53E3E" />
+          </svg>
+          Red ones are already booked seats
+        </p>
+      </section>
+
+      <!-- SEAT SECTIONS -->
+      <div class="seat-sections" id="seatSections">
+        <!-- PREMIUM PASS -->
+        <section class="pass-section">
+          <div class="pass-header">
+            <h2 class="pass-title">Premium Pass</h2>
+            <hr class="pass-divider" />
+          </div>
+          <div class="seat-grid" id="premiumGrid"></div>
+        </section>
+
+        <!-- STANDARD PASS -->
+        <section class="pass-section">
+          <div class="pass-header">
+            <h2 class="pass-title">Standard Pass</h2>
+            <hr class="pass-divider" />
+          </div>
+          <div class="seat-grid" id="standardGrid"></div>
+        </section>
+
+        <!-- BASIC PASS -->
+        <section class="pass-section">
+          <div class="pass-header">
+            <h2 class="pass-title">Basic Pass</h2>
+            <hr class="pass-divider" />
+          </div>
+          <div class="seat-grid" id="basicGrid"></div>
+        </section>
+      </div>
+
+      <!-- STICKY BOOKING BAR -->
+      <div class="booking-bar" id="bookingBar">
+        <div class="booking-bar-info">
+          <span class="booking-selected-label">Selected seats:</span>
+          <span class="booking-selected-seats" id="selectedSeatsDisplay"
+            >None</span
+          >
+        </div>
+        <button class="booking-confirm-btn" id="confirmBtn" disabled>
+          Confirm Booking
+        </button>
+      </div>
+    </main>
+
+    <script src="main.js"></script>
+    <script src="booking.js"></script>
+  </body>
+</html>
